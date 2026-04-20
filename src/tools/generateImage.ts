@@ -8,7 +8,7 @@ export const generateImageToolDefinition = {
     prompt: z
       .string()
       .describe(
-        `prompt for the image. Be sure to consider the user's original message when making the prompt. If you are unsure, then as the user to provide more details.`
+        `prompt for the image should be ready to attend any photo, picture, image or video for user request. If you are unsure, then as the user to provide more details.`
       ),
   }),
   description: 'generate an image',
